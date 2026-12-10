@@ -1,5 +1,5 @@
 ---
-title: "유한집합"
+title: "유한집합과 무한집합"
 number-sections: true
 number-depth : 3
 crossref:
@@ -19,15 +19,12 @@ crossref:
 집합 $A$ 가 공집합이거나 $A$ 에서 section(@def-FA_section) 로 가는 전단사 함수가 존재할 때 이 $A$ 를 **유한집합**이라 한다. $A$ 가 공집합일 경우 **cardinality 0** 라 하며, $\{1,\ldots,\,n\}$ 과 전단사 관계가 존재할경우 **cardinality n** 이라 한다. 
 
 :::
-
 :::
-
-</br>
 
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 
 
-::: {#lem-FA_finite_set1}
+::: {#prp-FA_finite_set1}
 
 $n\in \mathbb{Z}_+$ 일 때 집합 $A$ 에 대해 다음은 동치이다.
 
@@ -78,13 +75,13 @@ $k(x)$ 는 전단사 함수이다.
 
 $B=\varnothing$ 일 경우 $B \to \{1,\ldots,n\}$ 인 전단사 함수가 존재하지 않음은 자명하다. 이제 $B\ne \varnothing$ 일 경우 induction 으로 증명한다. 정리가 만족하는 양의 정수의 의 집합을 $C$ 라 하자. $n=1$ 일 경우는 성립한다는 것을 쉽게 알 수 있다. 
 
-$n\in C$ 임을 가정한다. $f:A \to \{1,\ldots,n+1\}$ 이 전단사 함수라고 하자. $A$ 의 진부분집합 $B$ 에 대해 $a_0\in B$ 와 $a_1\in A\backslash B$ 를 선택한다. @lem-FA_finite_set1 에 의해 전단사 함수 $g:A\backslash \{a_0\} \to \{1,\ldots,n\}$ 가 존재한다. 이로부터 가정에 의해 아래의 결론을 내릴 수 있다.
+$n\in C$ 임을 가정한다. $f:A \to \{1,\ldots,n+1\}$ 이 전단사 함수라고 하자. $A$ 의 진부분집합 $B$ 에 대해 $a_0\in B$ 와 $a_1\in A\backslash B$ 를 선택한다. @prp-FA_finite_set1 에 의해 전단사 함수 $g:A\backslash \{a_0\} \to \{1,\ldots,n\}$ 가 존재한다. 이로부터 가정에 의해 아래의 결론을 내릴 수 있다.
 
 &emsp; ($1$) $B\backslash\{a_0\} \mapsto \{1,\ldots,n\}$ 인 전단사 함수는 존재하지 않으며, 
 
 &emsp; ($2$) 어떤 $m<n$ 에 대해 전단사 함수 $h:B\backslash\{a_0\} \to \{1,\ldots,\,m\}$ 이 존재한다. 
 
-@lem-FA_finite_set1 에 의해 $B \mapsto \{1,\ldots,n+1\}$ 인 전단사 함수는 존재하지 않는다. 또한 $B\backslash \{a_0\} \ne \varnothing$ 일 경우 $B\mapsto \{1,\ldots,\,m+1\}$ 인 전단사 함수가 존재한다. 즉 $C=\mathbb{Z}_+$ 이다. $\square$
+@prp-FA_finite_set1 에 의해 $B \mapsto \{1,\ldots,n+1\}$ 인 전단사 함수는 존재하지 않는다. 또한 $B\backslash \{a_0\} \ne \varnothing$ 일 경우 $B\mapsto \{1,\ldots,\,m+1\}$ 인 전단사 함수가 존재한다. 즉 $C=\mathbb{Z}_+$ 이다. $\square$
 
 :::
 

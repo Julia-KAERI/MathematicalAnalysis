@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>1&nbsp; 집합 – Mathematical Analysis</title>
+<title>1&nbsp; 집합과 함수 – Mathematical Analysis</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -121,7 +121,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="사이드바 전환" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/part1/part1.html">해석학의 기반</a></li><li class="breadcrumb-item"><a href="../../src/part1/1_1_basic_of_naive_set_theory.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">집합</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/part1/part1.html">해석학의 기반</a></li><li class="breadcrumb-item"><a href="../../src/part1/1_1_basic_of_naive_set_theory.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">집합과 함수</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="사이드바 전환" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -172,7 +172,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../src/part1/1_1_basic_of_naive_set_theory.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">집합</span></span></a>
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">집합과 함수</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -281,16 +281,19 @@ window.Quarto = {
     <h2 id="toc-title">목차</h2>
    
   <ul>
-  <li><a href="#기본-개념" id="toc-기본-개념" class="nav-link active" data-scroll-target="#기본-개념"><span class="header-section-number">1.1</span> 기본 개념</a></li>
+  <li><a href="#집합" id="toc-집합" class="nav-link active" data-scroll-target="#집합"><span class="header-section-number">1.1</span> 집합</a>
+  <ul class="collapse">
+  <li><a href="#집합의-기본-개념" id="toc-집합의-기본-개념" class="nav-link" data-scroll-target="#집합의-기본-개념"><span class="header-section-number">1.1.1</span> 집합의 기본 개념</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/part1/part1.html">해석학의 기반</a></li><li class="breadcrumb-item"><a href="../../src/part1/1_1_basic_of_naive_set_theory.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">집합</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../src/part1/part1.html">해석학의 기반</a></li><li class="breadcrumb-item"><a href="../../src/part1/1_1_basic_of_naive_set_theory.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">집합과 함수</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">집합</span></h1>
+<h1 class="title"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">집합과 함수</span></h1>
 </div>
 
 
@@ -317,8 +320,10 @@ window.Quarto = {
 </div>
 <p>우리는 여기서 일단 집합에 대해 잘 안다고 가정한다.</p>
 <p><br></p>
-<section id="기본-개념" class="level2" data-number="1.1">
-<h2 data-number="1.1" class="anchored" data-anchor-id="기본-개념"><span class="header-section-number">1.1</span> 기본 개념</h2>
+<section id="집합" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="집합"><span class="header-section-number">1.1</span> 집합</h2>
+<section id="집합의-기본-개념" class="level3" data-number="1.1.1">
+<h3 data-number="1.1.1" class="anchored" data-anchor-id="집합의-기본-개념"><span class="header-section-number">1.1.1</span> 집합의 기본 개념</h3>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -583,6 +588,7 @@ A-(B\cap C) &amp;= A \cap (B \cap C)^C = A \cap (B^C \cup C^C) =  (A \cap B^C) \
 <p><br></p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->

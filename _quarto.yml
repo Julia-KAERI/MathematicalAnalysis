@@ -23,11 +23,10 @@ book:
   
     - part : src/part1/part1.qmd
       chapters :
-        - src/part1/1_1_basic_of_naive_set_theory.qmd
-        - src/part1/1_2_functions_and_relations.qmd
-        - src/part1/1_3_numbers.qmd
-        - src/part1/1_4_cartesian_products.qmd
-        - src/part1/1_5_finite_sets.qmd
+        - src/part1/1_1_sets_and_functions.qmd
+        - src/part1/1_2_numbers.qmd
+        - src/part1/1_3_finite_and_infinite_sets.qmd
+        
     - part : src/part2/part2.qmd
       chapters :
         - src/part2/2_1_basic_topology.qmd
