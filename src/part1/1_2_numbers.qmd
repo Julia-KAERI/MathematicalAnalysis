@@ -32,31 +32,31 @@ crossref:
 
 **덧셈에 대한 공리**
 
-1. [덧셈에 대해 닫혀있음] $a,\,b\in \mathbb{F} \implies a+b\in \mathbb{F}$.
+($1$) [덧셈에 대해 닫혀있음] $a,\,b\in \mathbb{F} \implies a+b\in \mathbb{F}$.
    
-2. [덧셈에 대한 결합법칙] $a,\,b,\,c\in \mathbb{F} \implies a+(b+c)=(a+b)+c$.
+($2$) [덧셈에 대한 결합법칙] $a,\,b,\,c\in \mathbb{F} \implies a+(b+c)=(a+b)+c$.
 
-3. [덧셈의 항등원] $\exists 0 \in \mathbb{F} \,\forall a\in \mathbb{F},\, a+0 = 0+a = a$.
+($3$) [덧셈의 항등원] $\exists 0 \in \mathbb{F} \,\forall a\in \mathbb{F},\, a+0 = 0+a = a$.
 
-4. [덧셈의 역원] $\forall a\in \mathbb{F} \exists x\in \mathbb{F}, \, a+x = x+a = 0$. 이 때 $a+x=0$ 이 되도록 하는 $x$ 를 $a$ 의 덧셈에 대한 역원이라고 하며 $-a$ 라고 쓴다. $a+(-b)$ 를 줄여서 $a-b$ 라고 쓴다.
+($4$) [덧셈의 역원] $\forall a\in \mathbb{F}\, \exists x\in \mathbb{F}, \, a+x = x+a = 0$. 이 때 $a+x=0$ 이 되도록 하는 $x$ 를 $a$ 의 덧셈에 대한 역원이라고 하며 $-a$ 라고 쓴다. $a+(-b)$ 를 줄여서 $a-b$ 라고 쓴다.
 
-5. [덧셈에 대한 교환법칙] $a,\,b\in \mathbb{F} \implies a+b=b+a$.
+($5$) [덧셈에 대한 교환법칙] $a,\,b\in \mathbb{F} \implies a+b=b+a$.
 
 **곱셈에 대한 공리**
 
-6. [곱셈에 대해 닫혀 있음] $a,\,b\in \mathbb{F}\implies ab\in \mathbb{F}$. 
+($6$) [곱셈에 대해 닫혀 있음] $a,\,b\in \mathbb{F}\implies ab\in \mathbb{F}$. 
 
-7. [곱셈애 대한 결합법칙] $a,\,b,\,c \in \mathbb{F}\implies (ab)c = a(bc)$.
+($7$) [곱셈애 대한 결합법칙] $a,\,b,\,c \in \mathbb{F}\implies (ab)c = a(bc)$.
 
-8. [곱셈의 항등원] $\exists 1 \in \mathbb{F},\, \forall a\in \mathbb{F},\, a\ne 1 \implies a1 = 1a = 1$. 
+($8$) [곱셈의 항등원] $\exists 1 \in \mathbb{F},\, \forall a\in \mathbb{F},\, a\ne 1 \implies a1 = 1a = 1$. 
 
-9.  [곱셈에 대한 역원] $\forall a\in \mathbb{F}\backslash \{0\} \, \exists x\in \mathbb{F},\, ax=xa=1$. 이 때 $x$ 를 $a$ 에 대한 곱셈의 역원이라고 하며 $1/a$ 혹은 $a^{-1}$ 이라고 쓴다. 
+($9$)  [곱셈에 대한 역원] $\forall a\in \mathbb{F}\backslash \{0\} \, \exists x\in \mathbb{F},\, ax=xa=1$. 이 때 $x$ 를 $a$ 에 대한 곱셈의 역원이라고 하며 $1/a$ 혹은 $a^{-1}$ 이라고 쓴다. 
 
-10. [곱셍에 대한 결합법칙] $a,\,b\in\mathbb{F}, ab=ba$.
+($10$) [곱셍에 대한 결합법칙] $a,\,b\in\mathbb{F}, ab=ba$.
 
 **분배법칙** 
 
-11. [분배법칙] $a,\,b,\,c \in \mathbb{F} \implies a(b+c)= ab + ac$.
+($11$) [분배법칙] $a,\,b,\,c \in \mathbb{F} \implies a(b+c)= ab + ac$.
 
 :::
 :::
@@ -74,9 +74,9 @@ crossref:
 
 체 $\mathbb{F}$ 가 전순서 집합이며 다음 성질을 만족하면 $\mathbb{F}$ 를 **순서체 (ordered field)** 라 한다.
 
-12. $x < y\implies x+z < y+z$,
+($12$) $x < y\implies x+z < y+z$,
 
-13. $x>y,\, z>0 \implies xz > yz$.
+($13$) $x>y,\, z>0 \implies xz > yz$.
 
 :::
 :::
@@ -84,14 +84,15 @@ crossref:
 
 ::: {.callout-note icon="false"}
 
-#### **Linear continuum**
+#### **선형 연속체**
 
 ::: {#def-FA_linear_continuum}
 
-아래의 성질을 가지는 집합을 **linear continuum** 이라 한다.
+아래의 성질을 가지는 집합을 **선형 연속체(linear continuum)** 라고 한다.
 
-14. 관계 $<$ 는 최소 상계 성질을 가진다.
-15. $x<y$ 일 때 $x<z<y$ 인 $z$ 가 집합 내에 존재한다.
+($14$) 관계 $<$ 는 최소 상계 성질을 가진다.
+
+($15$) $x<y$ 일 때 $x<z<y$ 인 $z$ 가 집합 내에 존재한다.
 
 :::
 :::
@@ -102,7 +103,7 @@ crossref:
 
 #### 실수의 집합 $\mathbb{R}$ 의 존재 가정
 
-Linear continuum 이며 순서체인 실수의 집합 $\mathbb{R}$ 이 존재한다.
+선형 연속체이며 순서체인 실수의 집합 $\mathbb{R}$ 이 존재한다.
 
 :::
 
@@ -140,7 +141,7 @@ $A\subset \mathbb{R}$ 이 다음 성질을 가지면 **귀납적(be inductive)**
 
 &emsp; ($2$) $n\in A \implies n+1 \in A$.
 
-$\mathcal{A}$ 를 inductive 한 집합의 집합족이라 할 때, 다음과 같이 정의된 $\mathbb{Z}_+$ 를 양의 정수라 한다.
+$\mathcal{A}$ 를 귀넙적인 집합의 집합족이라 할 때, 다음과 같이 정의된 $\mathbb{Z}_+$ 를 양의 정수라 한다.
 
 $$
 \mathbb{Z}_+ = \bigcap_{A\in \mathcal{A}}A.
@@ -212,7 +213,7 @@ $$
 
 ::: {#def-FA_section}
 
-양의 정수 $n$ 에 대해 $1$ 보다 크거나 같고 $n$ 보다 작은 양의 정수의 집합을 **section** 이라 하며 $S_n$ 으로 쓴다. 
+양의 정수 $n$ 에 대해 $1$ 보다 크거나 같고 $n$ 보다 작은 양의 정수의 집합을 **section** 이라 하며 $S_n$ 으로 표기한다.
 
 $$
 S_n = \{m\in \mathbb{Z}_+ : 1\le m < n\}
@@ -229,7 +230,7 @@ $$
 </div>
 
 ::: {.proof}
-$A$ 를 위 명제가 성립하는 양의 정수의 집합이라 하자. $1\in A$ 임은 자명하다. 이제 $n\in A \implies n+1\in A$ 임을 보이자. $\{1,\,2,\ldots,n+1\}$ 의 부분집합 $C$ 를 생각하자. $C=\{n+1\}$ 일 경우 최소값은 $n+1$ 이다. $C$ 가 $n+1$ 이외의 원소를 포함한다면 $C \cap \{1,\ldots,\,n\} \ne \varnothing$ 이며 $n\in A$ 이므로 $C\cap \{1,\ldots,n\}$ 에 최소값이 존재하며 그것은 $n+1$ 보다 크므로 $C$ 의 최소값이다. 즉 $A$ 는 inductive 하며 @prp-FA_positive_integers_are_inductive 에 의해 $A=\mathbb{Z}_+$ 이다. $\square$
+$A$ 를 위 명제가 성립하는 양의 정수의 집합이라 하자. $1\in A$ 임은 자명하다. 이제 $n\in A \implies n+1\in A$ 임을 보이자. $\{1,\,2,\ldots,n+1\}$ 의 부분집합 $C$ 를 생각하자. $C=\{n+1\}$ 일 경우 최소값은 $n+1$ 이다. $C$ 가 $n+1$ 이외의 원소를 포함한다면 $C \cap \{1,\ldots,\,n\} \ne \varnothing$ 이며 $n\in A$ 이므로 $C\cap \{1,\ldots,n\}$ 에 최소값이 존재하며 그것은 $n+1$ 보다 크므로 $C$ 의 최소값이다. 즉 $A$ 는 귀납적이며 @prp-FA_positive_integers_are_inductive 에 의해 $A=\mathbb{Z}_+$ 이다. $\square$
 :::
 
 </br>

@@ -269,8 +269,11 @@ window.Quarto = {
     <h2 id="toc-title">목차</h2>
    
   <ul>
-  <li><a href="#유한집합의-정의" id="toc-유한집합의-정의" class="nav-link active" data-scroll-target="#유한집합의-정의"><span class="header-section-number">3.1</span> 유한집합의 정의</a></li>
-  <li><a href="#유한집합의-기본-성질" id="toc-유한집합의-기본-성질" class="nav-link" data-scroll-target="#유한집합의-기본-성질"><span class="header-section-number">3.2</span> 유한집합의 기본 성질</a></li>
+  <li><a href="#유한집합" id="toc-유한집합" class="nav-link active" data-scroll-target="#유한집합"><span class="header-section-number">3.1</span> 유한집합</a>
+  <ul class="collapse">
+  <li><a href="#유한집합의-정의" id="toc-유한집합의-정의" class="nav-link" data-scroll-target="#유한집합의-정의"><span class="header-section-number">3.1.1</span> 유한집합의 정의</a></li>
+  <li><a href="#유한집합의-기본-성질" id="toc-유한집합의-기본-성질" class="nav-link" data-scroll-target="#유한집합의-기본-성질"><span class="header-section-number">3.1.2</span> 유한집합의 기본 성질</a></li>
+  </ul></li>
   <li><a href="#연습문제" id="toc-연습문제" class="nav-link" data-scroll-target="#연습문제">연습문제</a></li>
   </ul>
 </nav>
@@ -305,8 +308,10 @@ window.Quarto = {
 \DeclareMathOperator*{\argmax}{argmax}
 \]</span></p>
 </div>
-<section id="유한집합의-정의" class="level2" data-number="3.1">
-<h2 data-number="3.1" class="anchored" data-anchor-id="유한집합의-정의"><span class="header-section-number">3.1</span> 유한집합의 정의</h2>
+<section id="유한집합" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="유한집합"><span class="header-section-number">3.1</span> 유한집합</h2>
+<section id="유한집합의-정의" class="level3" data-number="3.1.1">
+<h3 data-number="3.1.1" class="anchored" data-anchor-id="유한집합의-정의"><span class="header-section-number">3.1.1</span> 유한집합의 정의</h3>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -318,7 +323,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container callout-body">
 <div id="def-FA_finte_set" class="theorem definition">
-<p><span class="theorem-title"><strong>정의 3.1</strong></span> 집합 <span class="math inline">\(A\)</span> 가 공집합이거나 <span class="math inline">\(A\)</span> 에서 section(<a href="1_2_numbers.html#def-FA_section" class="quarto-xref">정의&nbsp;<span>2.8</span></a>) 로 가는 전단사 함수가 존재할 때 이 <span class="math inline">\(A\)</span> 를 <strong>유한집합</strong>이라 한다. <span class="math inline">\(A\)</span> 가 공집합일 경우 <strong>cardinality 0</strong> 라 하며, <span class="math inline">\(\{1,\ldots,\,n\}\)</span> 과 전단사 관계가 존재할경우 <strong>cardinality n</strong> 이라 한다.</p>
+<p><span class="theorem-title"><strong>정의 3.1</strong></span> 집합 <span class="math inline">\(A\)</span> 가 공집합이거나 <span class="math inline">\(A\)</span> 에서 <a href="../../src/part1/1_2_numbers.html#def-FA_section">section</a> 로 가는 전단사 함수가 존재할 때 이 <span class="math inline">\(A\)</span> 를 <strong>유한집합</strong>이라 한다. <span class="math inline">\(A\)</span> 가 공집합일 경우 <strong>cardinality 0</strong> 라 하며, <span class="math inline">\(\{1,\ldots,\,n\}\)</span> 과 전단사 관계가 존재할경우 <strong>cardinality n</strong> 이라 한다.</p>
 </div>
 </div>
 </div>
@@ -339,15 +344,15 @@ h(x) = \left\{\begin{array}{ll}f(x), \quad &amp; \text{if } x\ne b \\ k, &amp;\t
 <p><span class="math display">\[
 k(x) = \left\{\begin{array}{ll} g(x),\quad&amp;\text{if }x\ne a\\ n+1, &amp;\text{if }x=a  \end{array} \right.
 \]</span></p>
-<p><span class="math inline">\(k(x)\)</span> 는 전단사 함수이다.</p>
+<p><span class="math inline">\(k(x)\)</span> 는 전단사 함수이다. <span class="math inline">\(\square\)</span></p>
 </div>
 <p><br></p>
 </section>
-<section id="유한집합의-기본-성질" class="level2" data-number="3.2">
-<h2 data-number="3.2" class="anchored" data-anchor-id="유한집합의-기본-성질"><span class="header-section-number">3.2</span> 유한집합의 기본 성질</h2>
+<section id="유한집합의-기본-성질" class="level3" data-number="3.1.2">
+<h3 data-number="3.1.2" class="anchored" data-anchor-id="유한집합의-기본-성질"><span class="header-section-number">3.1.2</span> 유한집합의 기본 성질</h3>
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 <div id="thm-FA_finite_set2" class="theorem">
-<p><span class="theorem-title"><strong>정리 3.1</strong></span> 집합 <span class="math inline">\(A\)</span> 와 <span class="math inline">\(n\in \mathbb{Z}_+\)</span> 에 대해 <span class="math inline">\(f:A \to \{1,\ldots,\,n\}\)</span> 인 전단사 함수 <span class="math inline">\(f\)</span> 가 존재한다고 하자. <span class="math inline">\(B\)</span> 가 <span class="math inline">\(A\)</span> 의 진부분 집합이라면 <span class="math inline">\(B \mapsto \{1,\ldots,\,n\}\)</span> 인 전단사 함수는 존재하지 않으며, <span class="math inline">\(B\ne \varnothing\)</span> 일 경우 어떤 <span class="math inline">\(m&lt;n\)</span> 에 대해 <span class="math inline">\(B \mapsto \{1,\ldots,m\}\)</span> 인 전단사 함수가 존재한다.</p>
+<p><span class="theorem-title"><strong>정리 3.1</strong></span> 집합 <span class="math inline">\(A\)</span> 와 <span class="math inline">\(n\in \mathbb{Z}_+\)</span> 에서 정의된 전단사 함수 <span class="math inline">\(f:A \to \{1,\ldots,\,n\}\)</span> 가 존재한다고 하자. <span class="math inline">\(B\)</span> 가 <span class="math inline">\(A\)</span> 의 진부분 집합이라면 <span class="math inline">\(B \mapsto \{1,\ldots,\,n\}\)</span> 인 전단사 함수는 존재하지 않으며, <span class="math inline">\(B\ne \varnothing\)</span> 일 경우 어떤 <span class="math inline">\(m&lt;n\)</span> 에 대해 <span class="math inline">\(B \mapsto \{1,\ldots,m\}\)</span> 인 전단사 함수가 존재한다.</p>
 </div>
 </div>
 <div class="proof">
@@ -430,6 +435,7 @@ k(a,\,b) = n \times (f(a)-1) + g(b)
 <p>라 하면 <span class="math inline">\(k\)</span> 는 단사함수이므로 <span class="math inline">\(A \times B\)</span> 는 유한집합이다. Induction 을 이용하면 임의의 유한 데카르트 곱에 대해 성립함을 보일 수 있다. <span class="math inline">\(\square\)</span></p>
 </div>
 <p><br></p>
+</section>
 </section>
 <section id="연습문제" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="연습문제">연습문제</h2>

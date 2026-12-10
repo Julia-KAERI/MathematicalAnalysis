@@ -8,7 +8,9 @@ crossref:
 
 {{< include ../../latexmacros.qmd >}}
 
-## 유한집합의 정의
+## 유한집합
+
+### 유한집합의 정의
 
 ::: {.callout-note icon="false"}
 
@@ -16,7 +18,7 @@ crossref:
 
 ::: {#def-FA_finte_set}
 
-집합 $A$ 가 공집합이거나 $A$ 에서 section(@def-FA_section) 로 가는 전단사 함수가 존재할 때 이 $A$ 를 **유한집합**이라 한다. $A$ 가 공집합일 경우 **cardinality 0** 라 하며, $\{1,\ldots,\,n\}$ 과 전단사 관계가 존재할경우 **cardinality n** 이라 한다. 
+집합 $A$ 가 공집합이거나 $A$ 에서 [section](1_2_numbers.qmd#def-FA_section) 로 가는 전단사 함수가 존재할 때 이 $A$ 를 **유한집합**이라 한다. $A$ 가 공집합일 경우 **cardinality 0** 라 하며, $\{1,\ldots,\,n\}$ 과 전단사 관계가 존재할경우 **cardinality n** 이라 한다. 
 
 :::
 :::
@@ -53,19 +55,19 @@ $$
 k(x) = \left\{\begin{array}{ll} g(x),\quad&\text{if }x\ne a\\ n+1, &\text{if }x=a  \end{array} \right.
 $$
 
-$k(x)$ 는 전단사 함수이다.
+$k(x)$ 는 전단사 함수이다. $\square$ 
 :::
 
 
 </br>
 
-## 유한집합의 기본 성질
+### 유한집합의 기본 성질
 
 <div class="border" style="background-color:#FFF0F5 ;padding:5px;">
 
 ::: {#thm-FA_finite_set2}
 
-집합 $A$ 와 $n\in \mathbb{Z}_+$ 에 대해 $f:A \to \{1,\ldots,\,n\}$ 인 전단사 함수 $f$ 가 존재한다고 하자. $B$ 가 $A$ 의 진부분 집합이라면 $B \mapsto \{1,\ldots,\,n\}$ 인 전단사 함수는 존재하지 않으며, $B\ne \varnothing$ 일 경우 어떤 $m<n$ 에 대해 $B \mapsto \{1,\ldots,m\}$ 인 전단사 함수가 존재한다.
+집합 $A$ 와 $n\in \mathbb{Z}_+$ 에서 정의된 전단사 함수 $f:A \to \{1,\ldots,\,n\}$ 가 존재한다고 하자. $B$ 가 $A$ 의 진부분 집합이라면 $B \mapsto \{1,\ldots,\,n\}$ 인 전단사 함수는 존재하지 않으며, $B\ne \varnothing$ 일 경우 어떤 $m<n$ 에 대해 $B \mapsto \{1,\ldots,m\}$ 인 전단사 함수가 존재한다.
 
 :::
 
